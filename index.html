@@ -26,6 +26,7 @@ a{color:var(--blue)}
 .brand{display:flex;align-items:center;gap:10px;font:800 24px Archivo,sans-serif;margin-right:auto}
 .brand i{display:inline-block;flex:none;width:30px;height:30px;box-sizing:border-box;border-radius:50%;border:2.5px solid currentColor;background:transparent;position:relative}
 .brand i::after{content:"";position:absolute;inset:5px;border-radius:50%;background:currentColor}
+.brand .logo{flex:none;width:36px;height:36px}
 .brand small{font:400 13px "Atkinson Hyperlegible",system-ui,sans-serif;opacity:.75}
 nav{display:flex;gap:4px;overflow-x:auto;max-width:100%}
 nav a{color:inherit;text-decoration:none;padding:10px 14px;border-radius:999px;font-weight:700;white-space:nowrap;min-height:44px;display:flex;align-items:center}
@@ -135,7 +136,7 @@ dialog::backdrop{background:#0009}
 </head>
 <body>
 <header class="top"><div class="bar">
-  <div class="brand"><i aria-hidden="true"></i><span id="appName">CheckUP</span> <small>bubble-sheet grader</small></div>
+  <div class="brand"><svg class="logo" viewBox="84 84 344 344" aria-hidden="true"><circle cx="256" cy="256" r="152" fill="none" stroke="currentColor" stroke-width="36"/><circle cx="256" cy="256" r="104" fill="currentColor"/><text x="256" y="234" text-anchor="middle" font-family="Archivo, 'Arial Black', sans-serif" font-weight="900" font-size="40" fill="var(--ink)">check</text><text x="256" y="306" text-anchor="middle" font-family="Archivo, 'Arial Black', sans-serif" font-weight="900" font-size="92" fill="var(--ink)" letter-spacing="-3">UP</text></svg><span id="appName">CheckUP</span> <small>bubble-sheet grader</small></div>
   <nav aria-label="Sections">
     <a href="#grade">Grade</a><a href="#assessments">Assessments</a><a href="#classes">Classes</a><a href="#results">Results</a>
   </nav>
