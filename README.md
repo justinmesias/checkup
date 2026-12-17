@@ -1,4 +1,4 @@
-# CheckUP · Bubble Sheet Grader (offline version)
+# TsekMate · Bubble Sheet Grader (offline version)
 
 © 2026 John Justin C. Mesias. All rights reserved. See `LICENSE.txt`. The code may not be copied, modified or redistributed without permission.
 
@@ -32,11 +32,11 @@ Open the link once **with internet** in Safari (iPhone) or Chrome (Android):
 - **iPhone:** Share → **Add to Home Screen**
 - **Android:** ⋮ menu → **Install app** or **Add to Home screen**
 
-After that, CheckUP opens from its icon and works offline.
+After that, TsekMate opens from its icon and works offline.
 
 ## Updating
 
-When you get new files, upload them to the same repository (same names) and commit. Phones pick up the new version the next time they open CheckUP with internet and show **"A new version of CheckUP is ready — Reload"**.
+When you get new files, upload them to the same repository (same names) and commit. Phones pick up the new version the next time they open TsekMate with internet and show **"A new version of TsekMate is ready — Reload"**.
 
 ## Data and privacy
 

@@ -1,2 +1,2 @@
-/*! CheckUP · Bubble Sheet Grader. (c) 2026 John Justin C. Mesias. All rights reserved. Not to be copied, modified or redistributed without permission. */
+/*! TsekMate · Bubble Sheet Grader. (c) 2026 John Justin C. Mesias. All rights reserved. Not to be copied, modified or redistributed without permission. */
 importScripts("engine.js"),self.onmessage=s=>{const{id:e,data:t,w:a,h:r,n:i,fmt:o,sets:n}=s.data;let c;try{c=Tsek.scan({data:t,width:a,height:r},Tsek.layout(i,o,n))}catch(s){c={ok:!1,error:String(s&&s.message||s)}}const g=c.ok?c.slips.map(s=>s.rect.g.buffer):[];self.postMessage({id:e,res:c},g)};
